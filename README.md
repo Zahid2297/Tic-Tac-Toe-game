@@ -1,16 +1,56 @@
-# React + Vite
+# Tic Tac Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A two-player Tic Tac Toe game built with React. Clean warm UI with a Hersheys-inspired brown gradient theme.
 
-Currently, two official plugins are available:
+![Gameplay](./preview/preview1.png)
+![Gameplay](./preview/preview2.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 3x3 game board
+- Two-player turn system (X and O)
+- Winner detection across all 8 lines
+- Draw detection when the board fills
+- Winning cells highlight in gold
+- Score tracking across rounds
+- New game reset button
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| React | UI and state management |
+| Vite | Dev server and bundler |
+| DM Sans | Clean UI font |
+| CSS-in-JS | Inline styling, no external CSS library |
+
+---
+
+## Getting Started
+
+```bash
+git clone https://github.com/Zahid2297/tic-tac-toe.git
+cd tic-tac-toe
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173)
+
+### Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## Game Logic
+
+- `checkWinner(board)` — loops all 8 win lines, returns winner or `"draw"`
+- `getWinLine(board)` — returns the 3 winning cell indices for highlight
+- All state managed with `useState` — no external libraries
